@@ -3,5 +3,6 @@ Hola este es la wiki del proyecto Genneticca
 ***
 [Personajes](https://github.com/hector1503/Genetticca/wiki/Personajes)
 
-![Imagen](/images/3020452.jpg)
-![Imagen](/image/3020452.jpg)
+[images/3020452.jpg]
+![Imagen](https://www.memegenerator.es/meme/25233278)
+[[images/3020452.jpg]]
