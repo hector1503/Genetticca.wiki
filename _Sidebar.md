@@ -1,0 +1,3 @@
+Guión
+GDD
+Personajes
